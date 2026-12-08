@@ -12,3 +12,4 @@
 | Сноуборд | GK.exe |
 | Сурикат | Surikat.exe |
 | Клуб | Club.exe |
+| Фонтан | Fontan.exe |
