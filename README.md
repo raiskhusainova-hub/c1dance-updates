@@ -13,3 +13,4 @@
 | Сурикат | Surikat.exe |
 | Клуб | Club.exe |
 | Новый год | Newyear.exe |
+| Уборка + Новый год | UborkaNewyear.exe |
